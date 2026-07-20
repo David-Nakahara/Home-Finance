@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HomeFinance.Api/HomeFinance.Api.csproj" />
+  <Project Path="HomeFinance.Application/HomeFinance.Application.csproj" />
+  <Project Path="HomeFinance.domain/HomeFinance.domain.csproj" />
+  <Project Path="HomeFinance.Infrastructure/HomeFinance.Infrastructure.csproj" />
+</Solution>

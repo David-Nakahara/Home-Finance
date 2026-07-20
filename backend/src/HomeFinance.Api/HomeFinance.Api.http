@@ -1,0 +1,46 @@
+@HomeFinance.Api_HostAddress = http://localhost:5121
+
+### Listar todas as pessoas
+GET {{HomeFinance.Api_HostAddress}}/api/pessoas
+Accept: application/json
+
+### Criar pessoa
+POST {{HomeFinance.Api_HostAddress}}/api/pessoas
+Content-Type: application/json
+
+{
+  "nome": "João",
+  "idade": 25
+}
+
+### Obter pessoa por ID
+GET {{HomeFinance.Api_HostAddress}}/api/pessoas/1
+Accept: application/json
+
+### Remover pessoa
+DELETE {{HomeFinance.Api_HostAddress}}/api/pessoas/1
+
+### Listar todas as transações
+GET {{HomeFinance.Api_HostAddress}}/api/transacoes
+Accept: application/json
+
+### Criar transação
+POST {{HomeFinance.Api_HostAddress}}/api/transacoes
+Content-Type: application/json
+
+{
+  "descricao": "Conta de luz",
+  "valor": 150.00,
+  "tipo": "Despesa",
+  "pessoaId": 1
+}
+
+### Obter transação por ID
+GET {{HomeFinance.Api_HostAddress}}/api/transacoes/1
+Accept: application/json
+
+### Listar totais financeiros
+GET {{HomeFinance.Api_HostAddress}}/api/totais
+Accept: application/json
+
+###
