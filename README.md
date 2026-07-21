@@ -71,7 +71,8 @@ http://localhost:5121/swagger
 ### Front-end
 
 ```
-cd frontend
+
+cd Home-Finance/frontend
 npm install
 npm run dev
 ```
